@@ -83,7 +83,6 @@
 /dev/st21nfc                                 u:object_r:nfc_device:s0
 
 ### NPU
-/dev/vertex10                                u:object_r:npu_device:s0
 
 ### qos
 /dev/bus_throughput                          u:object_r:pm_qos_device:s0
